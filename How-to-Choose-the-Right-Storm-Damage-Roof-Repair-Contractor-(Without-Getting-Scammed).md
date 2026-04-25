@@ -32,7 +32,7 @@ But if you notice something that seems actually wrong, then it probably is. If i
 
 **Call to Action**
 
-Punished Your Home Safety to Luck Invest some time to research, compare and select a professional who can provide you with credible results. [**Call Now**](tel:8059665331) reputable local service today to evaluate your roof and get the repairs you need without being scammed.
+Punished Your Home Safety to Luck Invest some time to research, compare and select a professional who can provide you with credible results. Call Now reputable local service today to evaluate your roof and get the repairs you need without being scammed.
 
 **Conclusion**
 

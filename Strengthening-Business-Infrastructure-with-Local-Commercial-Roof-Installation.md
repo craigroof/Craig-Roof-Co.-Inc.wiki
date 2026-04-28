@@ -18,7 +18,7 @@ When it comes to commercial construction, local expertise offers a distinct adva
 
 Engaging professionals who specialize in commercial roofing installation services ensures that every aspect of the project is tailored to local requirements. This includes material selection, insulation standards, and compliance with municipal regulations.
 
-Local providers also offer faster response times and more personalized service, which is critical during both installation and post-installation support. [Call Now](tel:8059665331) for local roofing experts.
+Local providers also offer faster response times and more personalized service, which is critical during both installation and post-installation support. Call Now for local roofing experts.
 
 **Key Benefits of Local Commercial Roof Installation**
 

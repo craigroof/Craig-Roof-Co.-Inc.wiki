@@ -60,7 +60,7 @@ By identifying the issues at the initial stage, you can avoid full-system replac
 
 Sealants and flashing are very critical to keep the water out; however, UV rays, thermal expansion, and aging can weaken them. During every inspection, you should confirm that all the flashing is secure, sealants are flexible, and penetration is fully sealed.
 
-Since these are the most leak-prone areas, they should not be overlooked. [**Contact**](mailto:msoraccojr@CraigRoof.com) our roofing experts for a professional inspection.
+Since these are the most leak-prone areas, they should not be overlooked. [**_Contact_**](mailto:msoraccojr@CraigRoof.com) our roofing experts for a professional inspection.
 
 **Monitor Interior Damage**
 

@@ -1,4 +1,4 @@
-Well, a commercial building is a huge investment, and every part is built to last as long as possible. However, aging can affect the condition of your roof and also risk other part of the building. You should also remember that roof replacement comes with a hefty price tag. [**Call Now**](tel:8059665331) to protect your investment.
+Well, a commercial building is a huge investment, and every part is built to last as long as possible. However, aging can affect the condition of your roof and also risk other part of the building. You should also remember that roof replacement comes with a hefty price tag. Call Now to protect your investment.
 
 ![alt](https://images.squarespace-cdn.com/content/v1/6650397c4ec8de041ef9f5de/3fd96dda-196a-4da7-9e5b-8981204b3207/Rofing.png?format=750w)
 
